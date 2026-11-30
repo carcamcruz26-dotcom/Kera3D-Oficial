@@ -4,7 +4,8 @@
 ### Generador de Plantillas de Sublimación y Mockups 3D
 *By Carlos Campos • AuroraLab*
 
-[![Descargar Última Versión](https://shields.io⬇️_DESCARGAR_AHORA_(Windows_%26_Linux)-v1.0.0-10b981?style=for-the-badge)](../../releases/latest)
+## [⬇️ DESCARGAR AHORA (Windows y Linux) — v1.0.0](../../releases/latest)
+
 
 **🎁 Incluye 5 días de prueba gratuita completa • 💻 100% Offline • 🔑 Licencia de por vida**
 
